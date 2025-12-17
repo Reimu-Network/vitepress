@@ -1,0 +1,353 @@
+@font-face {
+    font-family: "Minecraft";
+    src: url(./assets/fonts/woff2/Minecraft-Seven_v2.woff2) format(woff2),
+         url(./assets/fonts/woff/Minecraft-Seven_v2.woff) format(woff);
+}
+@font-face {
+    font-family: "Unifont";
+    src: url(./assets/fonts/woff2/unifont_jp-17.0.01.woff2) format(woff2),
+         url(./assets/fonts/woff/unifont_jp-17.0.01.woff) format(woff);
+}
+:root{
+    --color-0: #000000;
+    --background-color-0: #000000;
+    --color-1: #0000aa;
+    --background-color-1: #00002a;
+    --color-2: #00aa00;
+    --background-color-2: #002a00;
+    --color-3: #00aaaa;
+    --background-color-3: #002a2a;
+    --color-4: #aa0000;
+    --background-color-4: #2a0000;
+    --color-5: #aa00aa;
+    --background-color-5: #2a002a;
+    --color-6: #ffaa00;
+    --background-color-6: #2a2a00;
+    --color-7: #aaaaaa;
+    --background-color-7: #2a2a2a;
+    --color-8: #555555;
+    --background-color-8: #151515;
+    --color-9: #5555ff;
+    --background-color-9: #15153f;
+    --color-a: #55ff55;
+    --background-color-a: #153f15;
+    --color-b: #55ffff;
+    --background-color-b: #153f3f;
+    --color-c: #ff5555;
+    --background-color-c: #3f1515;
+    --color-d: #ff55ff;
+    --background-color-d: #3f153f;
+    --color-e: #ffff55;
+    --background-color-e: #3f3f15;
+    --color-f: #ffffff;
+    --background-color-f: #3f3f3f;
+    --shadow-offset: 0.1em;
+    font-size: 16px;
+}
+html, body{
+    margin: 0;
+    padding: 0;
+    font-family: "Minecraft", "Unifont", sans-serif;
+}
+:lang(ja),
+:lang(zh),
+:lang(ko),
+:lang(th),
+:lang(hi),
+:lang(ar),
+:lang(he) {
+    font-family: "Unifont", sans-serif;
+    --shadow-offset: 0.0625em; 
+}
+p, span{
+    color: var(--color-8);
+}
+details{
+    color: var(--color-0);
+    background-color: whitesmoke;
+}
+summary{
+    padding: 0.5rem;
+    cursor: pointer;
+}
+a{
+    text-decoration: none;
+    color: var(--color-1);
+}
+a:hover{
+    text-decoration: underline;
+    text-decoration-thickness: var(--shadow-offset);
+    color: var(--color-1);
+}
+strong{
+    font-weight: 400;
+    color: var(--color-0);
+}
+h1, h2, h3, h4, h5, h6{
+    font-weight: 400;
+    color: var(--color-0);
+}
+h2{
+    border-top: 1px solid var(--color-7);
+    padding-top: 1rem;
+    margin-top: 1rem;
+}
+[class^="language-"]{
+    background-color: #f5f5f5;
+    border-radius: 0.5em;
+    display: flex;
+}
+[class^="language-"] span{
+    position: absolute;
+    right: 0;
+    margin: 0.5em;
+}
+[class^="language-"] button{
+    z-index: 1;
+    opacity: 0;
+    position: absolute;
+    right: 0;
+    margin: 0.5em;
+    width: 2em;
+    height: 2em;
+    transition: opacity 0.2s;
+}
+[class^="language-"]:hover button{
+    z-index: 1;
+    opacity: 1;
+    transition: opacity 0.2s;
+}
+[class^="language-"] pre{
+    width: 100%;
+    margin: 1em 0;
+}
+code{
+    font-family: 'Unifont';
+}
+code span{
+    position: relative !important;
+}
+.custom-block{
+    border-radius: 0.5em;
+    padding: 1rem;
+    margin: 1rem 0;
+}
+.info{
+    background-color: #f5f5f5;
+}
+.tip{
+    background-color: #d5d5ff;
+}
+.warning{
+    background-color: #ffffb5;
+}
+.danger{
+    background-color: #ffb5b5;
+}
+.custom-block-title{
+    color: var(--color-0);
+}
+.language{
+    display: inline-block;
+    font-weight: 400;
+    font-family: "Unifont", sans-serif;
+    color: var(--color-8);
+    border: var(--shadow-offset) solid var(--color-7);
+    border-radius: 0.5em;
+    background: whitesmoke;
+    width: 100%;
+}
+.contnair{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.left, .right{
+    width: auto;
+}
+.content{
+    margin: 0 1rem;
+    width: 70%;
+}
+.posts{
+    display: block;
+    margin: 1rem;
+    background-color: whitesmoke;
+    padding: 1rem;
+    border-radius: 0.2rem;
+    text-decoration-color: var(--color-0) !important;
+    transition: background-color 0.2s;
+}
+.posts:active{
+    background-color: gainsboro;
+    transition: background-color 0.2s;
+}
+.header{
+    position: relative;
+    z-index: 9999;
+    width: 100%;
+    text-align: center;
+}
+.header nav{
+    height: 4rem;
+    display: flex;
+    position: fixed;
+    background-color: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(1em);
+}
+.header nav ul{
+    margin: 0;
+    padding: 0;
+}
+.header nav ul li{
+    margin: 0;
+    list-style: none;
+    font-family: "Minecraft", "Unifont", sans-serif !important;
+}
+.nav_horiz li{
+    float: left;
+}
+.nav_horiz div{
+    display: inline-block;
+    height: 4rem;
+    width: calc(100vw - 32rem);
+    display: flex;
+    justify-content: end;
+    padding-top: 0 !important;
+}
+.nav_vert{
+    position: absolute;
+    left: -12rem;
+    width: 12rem;
+    height: 100vh;
+    z-index: 10000;
+    background-color: white;
+    transition: left 0.2s;
+}
+.nav_vert li a{
+    width: 12rem !important;
+}
+.nav_vert .link_logo a{
+    width: 3rem !important;
+}
+.header nav ul li a{
+    width: 8rem;
+    height: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    transition: background-color 0.2s;
+    color: var(--color-c);
+    text-shadow: var(--shadow-offset) var(--shadow-offset) 0 var(--background-color-c);
+    text-decoration: none;
+}
+.header nav ul li a:hover{
+    background-color: rgba(0, 0, 0, 0.05);
+    transition: background-color 0.2s;
+}
+.header nav ul li a:active{
+    background-color: rgba(0, 0, 0, 0.1);
+    transition: background-color 0.2s;
+}
+.header nav ul li a img{
+    user-select: none;
+    pointer-events: none;
+}
+.header div{
+    padding-top: 4rem;
+}
+.logo{
+    width: 50%;
+    max-width: 50vh;
+    user-select: none;
+    pointer-events: none;
+}
+.link_logo{
+    float: left;
+}
+.link_logo a{
+    width: 3rem !important;
+    height: 3rem !important;
+    margin: 0.5rem !important;
+    border-radius: 50%;
+}
+#sidemenu-check{
+    display: none;
+}
+.sidemenu-btn{
+    display: block;
+    font-size: 2rem;
+    height: 100vh;
+    width: 100vw;
+    margin: 0;
+    visibility: hidden;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-c);
+    text-shadow: 0.075em 0.075em 0 var(--background-color-c);
+    user-select: none;
+    z-index: 9999;
+    background-color: rgba(0, 0, 0, 0);
+    position: absolute;
+    left: 0;
+    top: 0;
+    pointer-events: none;
+    transition: background-color 0.2s, visibility 0.2s;
+}
+.sidemenu-btn::after{
+    content: "menu";
+    font-family: 'Material Symbols Outlined';
+    color: var(--color-c);
+    text-shadow: 0.075em 0.075em 0 var(--background-color-c);
+    width: 3rem;
+    height: 3rem;
+    margin: 0.5rem;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border-radius: 50%;
+    visibility: visible;
+    position: absolute;
+    left: 0;
+    top: 0;
+    pointer-events: all;
+}
+.sidemenu-btn:hover::after{
+    background-color: whitesmoke;
+    transition: background-color 0.2s;
+}
+.sidemenu-btn:active::after{
+    background-color: gainsboro;
+    transition: background-color 0.2s;
+}
+#sidemenu-check:checked + .sidemenu-btn::after{
+    content: "close";
+    color: var(--color-c);
+    text-shadow: 0.05em 0.05em 0 var(--background-color-c) !important;
+    left: 12rem;
+}
+#sidemenu-check:checked + .sidemenu-btn{
+    position: absolute;
+    visibility: visible;
+    background-color: rgba(0, 0, 0, 0.5);
+    transition: background-color 0.2s;
+    pointer-events: all;
+}
+#sidemenu-check:checked ~ .nav_vert{
+    left: 0;
+    transition: left 0.2s;
+}
+@media screen and (max-width: 44rem){
+    .header nav .nav_horiz{
+        display: none !important;
+    }
+    .sidemenu-btn::after{
+        display: flex;
+    }
+}
+.copy::before{
+    content: "content_copy";
+    font-family: "Material Symbols Outlined";
+}

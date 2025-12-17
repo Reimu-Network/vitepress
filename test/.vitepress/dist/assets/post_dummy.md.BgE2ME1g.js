@@ -1,0 +1,1 @@
+import{E as t,c as e,o as a}from"./chunks/framework.DQXZPvby.js";const _=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"post/dummy.md","filePath":"post/dummy.md"}'),o={name:"post/dummy.md"};function s(r,m,c,n,d,p){return a(),e("div")}const f=t(o,[["render",s]]);export{_ as __pageData,f as default};
